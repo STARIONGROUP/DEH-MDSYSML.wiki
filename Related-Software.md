@@ -1,3 +1,19 @@
-More content coming soon...
+The MDSYSML adapter works in combination with COMET:
 
-> Related software with links and how its related (may be standardized. Copy paste sections to refer to each of our products
+https://github.com/RHEAGROUP/COMET-IME-Community-Edition/wiki
+
+with the SDK:
+
+https://github.com/RHEAGROUP/COMET-SDK-Community-Edition/wiki
+
+Other adapters can be found here:
+
+https://github.com/RHEAGROUP/DEH-CAPELLA/wiki
+
+https://github.com/RHEAGROUP/DEH-EASYSML/wiki
+
+https://github.com/RHEAGROUP/DEH-MATLAB/wiki
+
+https://github.com/RHEAGROUP/DEH-ECOSIMPRO/wiki
+
+https://github.com/RHEAGROUP/DEH-CATIA/wiki
