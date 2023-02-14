@@ -1,3 +1,5 @@
 Contributions to the code-base are welcome. However, before we can accept your contributions we ask any contributor to sign the Contributor License Agreement(s) (CLA) and send this digitally signed to s.gerene@rheagroup.com.
 
 We ask that all contributors sign the [Individual Contributor License Agreement](https://github.com/RHEAGROUP/DEH-MATLAB/blob/master/CLA/individual%20contributor%20License%20Agreement%20v.2.pdf). If you are making contributions on behalf of an organization we ask that you also sign the [Corporate Contributor License Agreement](https://github.com/RHEAGROUP/DEH-MATLAB/blob/master/CLA/Corporate%20Contributor%20License%20Agreement%20v.2.pdf). The Corporate CLA legally binds the corporation, so it must be signed by a person with authority to enter into legal contracts on behalf of the corporation.
+
+The MDSYSML Adapter for COMET, as the COMET-IME Community Edition are provided to the community under the [GNU General Public License](https://github.com/RHEAGROUP/COMET-IME-Community-Edition/blob/master/LICENSE).
