@@ -1,3 +1,5 @@
-More content coming soon...
+The repository with the latest release can be found here:
 
-> where to download, how to install
+https://github.com/RHEAGROUP/DEH-MDSYSML/releases/latest
+
+Please check out the page on Contributing and Licencing
