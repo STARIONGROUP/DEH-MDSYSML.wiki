@@ -6,6 +6,10 @@ with the SDK:
 
 https://github.com/RHEAGROUP/COMET-SDK-Community-Edition/wiki
 
+uses the DEH-CommonJ Library:
+
+https://github.com/RHEAGROUP/DEH-CommonJ/wiki
+
 Other adapters can be found here:
 
 https://github.com/RHEAGROUP/DEH-CAPELLA/wiki
